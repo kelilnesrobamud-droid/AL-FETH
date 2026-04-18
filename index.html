@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>አል ፈትህ ህትመት እና ማስታወቂያ - ጥራት እና ታማኝነት</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans Ethiopic', sans-serif; scroll-behavior: smooth; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(17, 24, 39, 0.75), rgba(17, 24, 39, 0.75)), url('https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover; background-position: center;
+        }
+        .service-card:hover img { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="bg-blue-700 text-white font-bold text-xl w-10 h-10 flex items-center justify-center rounded-lg mr-3 shadow-lg">አፈ</div>
+                <div class="text-2xl font-bold text-gray-900 tracking-tight">አል ፈትህ <span class="text-blue-700">ህትመት</span></div>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium items-center">
+                <a href="#" class="hover:text-blue-700 transition">ዋና ገጽ</a>
+                <a href="#services" class="hover:text-blue-700 transition">አገልግሎቶች</a>
+                <a href="#about" class="hover:text-blue-700 transition">ስለ እኛ</a>
+                <a href="#contact" class="bg-blue-700 text-white px-6 py-2.5 rounded-full hover:bg-blue-800 transition shadow-md active:scale-95">ያግኙን</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg text-white py-40 px-6 text-center">
+        <div class="container mx-auto">
+            <span class="bg-blue-600/30 text-blue-200 px-4 py-1.5 rounded-full text-sm font-semibold tracking-wider mb-6 inline-block border border-blue-500/30">ከ2010 ጀምሮ በታማኝነት</span>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">ለቢዝነስዎ ውበት <br><span class="text-blue-400">ጥራት ያለው ህትመት</span></h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto">ከዲጂታል ህትመት እስከ ትላልቅ የማስታወቂያ ሰሌዳዎች፤ የድርጅትዎን ገጽታ የሚቀይሩ ስራዎችን በዘመናዊ ቴክኖሎጂ እናቀርባለን።</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#services" class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-full font-bold text-lg shadow-xl transition-all">አገልግሎቶቻችን</a>
+                <a href="tel:+251927713359" class="bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/20 text-white px-10 py-4 rounded-full font-bold text-lg transition-all">አሁኑኑ ይደውሉ</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-12 bg-white border-b">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div><p class="text-3xl font-bold text-blue-700">500+</p><p class="text-gray-500">ደስተኛ ደንበኞች</p></div>
+                <div><p class="text-3xl font-bold text-blue-700">10+</p><p class="text-gray-500">ዓመታት ልምድ</p></div>
+                <div><p class="text-3xl font-bold text-blue-700">24/7</p><p class="text-gray-500">ድጋፍ</p></div>
+                <div><p class="text-3xl font-bold text-blue-700">100%</p><p class="text-gray-500">ጥራት</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="container mx-auto py-24 px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">የምንሰጣቸው አገልግሎቶች</h2>
+            <p class="text-gray-500 max-w-xl mx-auto">ለድርጅትዎ የሚያስፈልጉ ማንኛቸውም የማስታወቂያ እና የህትመት ፍላጎቶችን በአንድ ቦታ ያገኛሉ።</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden service-card transition duration-300">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500" alt="Digital Printing">
+                </div>
+                <div class="p-8">
+                    <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-print text-xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">ዲጂታል ህትመት</h3>
+                    <p class="text-gray-600 leading-relaxed">ባነር፣ ፍሌክስ፣ ፖስተር፣ የቢዝነስ ካርድ እና ሰነዶችን በከፍተኛ ጥራት እና ፍጥነት እናትማለን።</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden service-card transition duration-300">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500" alt="Branding">
+                </div>
+                <div class="p-8">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-pen-nib text-xl text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">ብራንዲንግ</h3>
+                    <p class="text-gray-600 leading-relaxed">የመኪና፣ የሱቅ ፊት ለፊት እና የውስጥ ቢሮ ዲዛይን እንዲሁም የሎጎ ስራዎችን በባለሙያ እንሰራለን።</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden service-card transition duration-300">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1529511582893-2d7e684dd128?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500" alt="Promotional">
+                </div>
+                <div class="p-8">
+                    <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-gift text-xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">የማስተዋወቂያ ስጦታዎች</h3>
+                    <p class="text-gray-600 leading-relaxed">በቲሸርት፣ በኩባያ (Mug)፣ በዩኤስቢ (USB) እና በደብተር ላይ የሚደረጉ የህትመት ስራዎች።</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gray-900 text-white pt-20 pb-10 px-6">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16 border-b border-gray-800 pb-16">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 italic">አል ፈትህ</h3>
+                    <p class="text-gray-400 leading-relaxed">ከአስር ዓመት በላይ ልምድ ያለው የህትመት እና የማስታወቂያ ድርጅታችን የእርስዎን ስራ በታማኝነት ለመረከብ ዝግጁ ነው።</p>
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-400 transition"><i class="fab fa-twitter"></i></a>
+                        <a href="https://t.me/alfeth" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-500 transition"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">ፈጣን ሊንኮች</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">ዋና ገጽ</a></li>
+                        <li><a href="#services" class="hover:text-white transition">አገልግሎቶቻችን</a></li>
+                        <li><a href="#" class="hover:text-white transition">የሰራናቸው ስራዎች</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">ያግኙን</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-6">የአድራሻ መረጃ</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-phone-alt text-blue-500 mt-1 mr-4"></i>
+                            <span class="text-gray-400">+251 927713359</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-blue-500 mt-1 mr-4"></i>
+                            <span class="text-gray-400">info@alfeth.com</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-blue-500 mt-1 mr-4"></i>
+                            <span class="text-gray-400">አዲስ አበባ፣ መገናኛ ማራቶን ህንጻ ፊት ለፊት</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center text-gray-500 text-sm">
+                <p>&copy; 2026 አል ፈትህ ህትመት እና ማስታወቂያ። መብቱ በህግ የተጠበቀ ነው።</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
